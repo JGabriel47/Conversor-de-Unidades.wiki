@@ -12,5 +12,6 @@ Instalar diretamente via terminal:
 ```bash
 sudo apt update
 sudo apt install -y virtualbox virtualbox-ext-pack
+***
 
 ⬅️ [[Voltar ao Início|Home]] | ➡️ [[Seguinte: Criação e Configuração|2-Criacao-e-Configuracao]]
